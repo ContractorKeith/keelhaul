@@ -1,7 +1,7 @@
 # keelhaul — Build Plan
 
-Status: 0.1.0 released 2026-11-05 (all v1 rows shipped; Later rows remain). Decisions come from the 2026-11-04 grill. Studied
-restic (scope and spec model), borg, kopia, duplicacy (license excludes it as a model) and
+Status: 0.1.0 released 2026-11-05 (all v1 rows shipped; Later rows remain). Decisions come from the 2026-11-04 grill. References include
+restic (scope and spec model), borg, kopia, Duplicacy and
 rclone (backend shape). The repository format is `docs/SPEC.md`.
 
 ## 1. Problem and goal
